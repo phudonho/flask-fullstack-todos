@@ -27,3 +27,13 @@ Open http://127.0.0.1:5000 in your browser.
 - Database: SQLite file `backend/app.db` auto‑created on first run.  
 - Frontend is served directly by Flask from `frontend/`.  
 - For production, consider running with `gunicorn` or containerize with Docker.
+
+
+project-root/
+  backend/            # Flask app
+    app.py
+    requirements.txt
+  frontend/           # FE (React/Vite/Next/Astro...)
+    package.json
+  .gitignore
+  README.md
